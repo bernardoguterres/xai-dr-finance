@@ -265,10 +265,12 @@ class RuleGenerator:
         Args:
             rules_dict: Output from generate_rules()
             format: 'json', 'csv', or 'latex'
-            output_path: Optional file path (auto-generated if None)
+            output_path: Optional file path. JSON/CSV default to ./outputs; LaTeX
+                returns text without writing when omitted.
 
         Returns:
-            Formatted string if no output_path, None otherwise
+            JSON/CSV write to a file and return None. LaTeX returns its text,
+            optionally also writing it to output_path.
         """
         if format == 'json':
             return self._export_json(rules_dict, output_path)
