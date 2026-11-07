@@ -93,3 +93,7 @@ thesis/*.fls
 Thumbs.db
 ehthumbs.db
 Desktop.ini
+
+# Local project notes and assistant settings (kept on disk, never committed)
+CLAUDE.md
+.claude/
